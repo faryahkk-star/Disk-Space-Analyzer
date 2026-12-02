@@ -1,5 +1,5 @@
 from pathlib import Path
-import os
+import os00
 
 
 class DiskAnalyzer:
